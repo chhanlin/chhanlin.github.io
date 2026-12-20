@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对镜h1v1_对镜h1v1单人互动_对镜h1v1沉浸体验</title>
+<meta name="description" content="对镜h1v1是专注单人镜前互动的沉浸式体验品牌，提供对镜h1v1课程、场景搭配与月度打卡方案，让每一次对视都成为自我表达。">
+<meta name="keywords" content="对镜h1v1,对镜h1v1单人互动,对镜h1v1沉浸体验">
+<meta property="og:title" content="对镜h1v1_对镜h1v1单人互动_对镜h1v1沉浸体验">
+<meta property="og:description" content="对镜h1v1，专注单人镜前互动的沉浸式体验品牌，课程、场景、打卡与社区一体。">
+<link rel="canonical" href="https://example.com/duijing-h1v1/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "对镜h1v1",
+  "url": "https://example.com/duijing-h1v1/",
+  "description": "对镜h1v1是专注单人镜前互动的沉浸式体验品牌，提供对镜h1v1课程、场景搭配与月度打卡方案。",
+  "foundingDate": "2019-04-18",
+  "sameAs": ["https://example.com/duijing-h1v1/weibo", "https://example.com/duijing-h1v1/douyin"],
+  "contactPoint": {"@type":"ContactPoint","contactType":"客户服务","email":"hello@example.com","availableLanguage":"zh-CN"}
+}
+</script>
+<style>
+:root{
+  --brand:#2f3b8f;
+  --brand-2:#5b6cf0;
+  --brand-soft:#e8ebff;
+  --accent:#f0a13c;
+  --ink:#1b2138;
+  --body:#464e6b;
+  --line:#dfe3f2;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --ok:#1f8a6d;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,48,110,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{color:var(--ink);line-height:1.35;margin:0 0 .6em;font-weight:700}
+h1{font-size:clamp(1.7rem,3.4vw,2.65rem);letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.3vw,1.22rem)}
+p{margin:0 0 1.05em}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+::selection{background:var(--brand-soft);color:var(--ink)}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,253,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:.02em}
+.logo .dot{width:26px;height:26px;border-radius:50%;background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--accent));flex:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .75rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-menu{display:flex;gap:.25rem;align-items:center;margin:0;padding:0;list-style:none;margin-left:auto}
+.nav-menu a{
+  display:block;padding:.42rem .78rem;border-radius:999px;color:var(--body);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-menu a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff!important;
+  padding:.5rem 1.05rem;border-radius:999px;font-weight:600;
+}
+.nav-cta:hover{filter:brightness(1.08);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 82% -12%,rgba(91,108,240,.24),transparent 62%),
+    radial-gradient(760px 340px at 6% 18%,rgba(240,161,60,.16),transparent 60%),
+    linear-gradient(180deg,#eef0fc,#f6f7fd 72%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);color:var(--brand);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+  box-shadow:0 4px 14px rgba(47,59,143,.08);
+}
+.hero h1 span{background:linear-gradient(120deg,var(--brand),var(--brand-2) 60%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{font-size:1.04rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.72rem 1.4rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(47,59,143,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,59,143,.34);color:#fff}
+.btn-ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px dashed var(--line);padding-top:1.1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+.stat span{font-size:.84rem;color:#6b7395}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:var(--card);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink);border:1px solid var(--line);
+  max-width:64%;
+}
+.hero-badge b{color:var(--brand)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.9rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head p{margin-bottom:0}
+.alt{background:linear-gradient(180deg,#fff,#f2f4fe)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,2.2vw,1.8rem);box-shadow:0 6px 20px rgba(35,48,110,.05)}
+
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:0 0 auto 0;height:4px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:transform .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d0f5}
+.card:hover::after{transform:scaleX(1)}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.93rem;margin-bottom:.8rem}
+.card .tagline{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.06em}
+.card .meta{font-size:.82rem;color:#7a82a4}
+
+.feature-list{list-style:none;padding:0;margin:.6rem 0 0}
+.feature-list li{position:relative;padding-left:1.3rem;font-size:.93rem;margin-bottom:.35rem}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:.5rem;height:.5rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;counter-increment:step;transition:transform .2s,border-color .2s}
+.step:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.step::before{
+  content:"0" counter(step);display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--brand-2);
+  font-weight:700;margin-bottom:.3rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;margin:0}
+
+/* filter + articles */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--body);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;font-size:.9rem;font-family:inherit;
+  background:var(--card);color:var(--ink);min-width:11rem;
+}
+.search-box input::placeholder{color:#9aa1c0}
+.search-box button{
+  background:var(--brand-soft);border:1px solid var(--line);border-radius:999px;padding:.5rem .95rem;
+  font-size:.88rem;color:var(--brand);cursor:pointer;font-family:inherit;font-weight:600;
+}
+.article-card{display:flex;flex-direction:column}
+.article-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:.9rem}
+.article-card .excerpt{font-size:.92rem;color:#5b6285}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.34rem .78rem;
+  font-size:.83rem;color:var(--body);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#fff}
+.icon-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.icon-btn.like[aria-pressed="true"]{background:#fdeee6;border-color:var(--accent);color:#b96c12}
+.empty{grid-column:1/-1;text-align:center;padding:2rem;color:#7a82a4;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:var(--brand-2);box-shadow:0 8px 22px rgba(47,59,143,.08)}
+summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:600;color:var(--ink);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700;transition:transform .2s;flex:none;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details .answer{padding:0 1.1rem 1rem;font-size:.93rem;margin:0}
+
+/* quote / brands */
+.quote-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.quote{background:var(--card);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;font-size:.93rem}
+.quote b{display:block;margin-top:.6rem;color:var(--ink);font-size:.86rem}
+
+/* footer */
+.site-footer{background:linear-gradient(180deg,#1b2138,#232b4c);color:#c6cde8;padding:clamp(2.2rem,4vw,3.2rem) 0 1.2rem;margin-top:0}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:1.6rem}
+.site-footer p,.site-footer li{font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9c1e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f97bd;
+}
+.subscribe{display:flex;gap:.4rem;margin-top:.6rem}
+.subscribe input{flex:1;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;padding:.5rem .7rem;font-size:.88rem;font-family:inherit}
+.subscribe input::placeholder{color:#9aa2c7}
+.subscribe button{border-radius:10px;border:none;background:var(--accent);color:#2a1c02;font-weight:700;padding:.5rem .9rem;cursor:pointer;font-family:inherit;font-size:.88rem}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;
+    box-shadow:0 16px 30px rgba(35,48,110,.12);display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.65rem .8rem;font-size:.98rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-badge{display:none}
+  .g3{grid-template-columns:1fr}
+  .quote-strip{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .g2,.g4,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="对镜h1v1 首页"><span class="dot" aria-hidden="true"></span>对镜h1v1</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#brand">品牌</a></li>
+      <li><a href="#program">课程</a></li>
+      <li><a href="#method">方法</a></li>
+      <li><a href="#journal">观察</a></li>
+      <li><a href="#faq">问答</a></li>
+      <li><a class="nav-cta" href="#join">预约体验</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">单人镜前互动 · 沉浸式自察</span>
+        <h1>对镜h1v1，让一次<span>一对一</span>的对视练习，成为可复用的自信方法</h1>
+        <p class="hero-lead">对镜h1v1是一套围绕“镜前单人互动”设计的沉浸式体验体系：从站姿与呼吸开始，到眼神停留、表情管理、语言组织，再到镜头前的自我表达，全程一对一带练，不依赖他人评价，只与你自己的影像对话。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#program">查看对镜h1v1课程</a>
+          <a class="btn btn-ghost" href="#journal">阅读对镜h1v1观察</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12,800+</b><span>累计单人镜前练习场次</span></div>
+          <div class="stat"><b>68 位</b><span>对镜h1v1认证带练教练</span></div>
+          <div class="stat"><b>4.9 / 5</b><span>学员沉浸体验满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=1000&q=80" alt="学员在落地镜前进行对镜h1v1单人互动练习，镜中呈现正面站姿与眼神交流" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge"><b>对镜h1v1</b> 场景化镜前训练：从 5 分钟到 45 分钟，单人也能完成完整闭环。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- brand -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Brand</div>
+        <h2>为什么品牌选择只做“对镜h1v1”这一件事</h2>
+        <p>镜前的自我观看常被误认为简单的照镜子，而对镜h1v1关注的是观看过程中的稳定输出：你如何在镜中识别紧张，如何让呼吸下降一档，如何把一句自我介绍说完整，如何在镜头前保持眼神而不是闪躲。我们把这些问题拆成可训练的动作与时长，用一对一的形式保证节奏不被稀释。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">单人结构</span>
+          <h3>不被打断的完整注意力</h3>
+          <p>对镜h1v1采用单人镜前互动结构，整段练习只保留你、镜子与带练教练三方视线。没有观众席，也没有边练边点评的打断，注意力因此可以完整停留在表情与姿态的细小变化上。</p>
+          <ul class="feature-list">
+            <li>单次时长 5 / 20 / 45 分钟三档</li>
+            <li>带练教练只在节点给出反馈</li>
+            <li>全程可回看镜前录像</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tagline">沉浸程度</span>
+          <h3>让注意力回到身体本身</h3>
+          <p>沉浸体验来自感官收拢：低照度顶光、镜面边缘的柔光条、稳定节拍器与呼吸提示音。对镜h1v1把环境噪声降到最低，让肩颈是否放松、下颌是否紧绷这些信号更容易被察觉。</p>
+          <ul class="feature-list">
+            <li>镜前 1.2 米视线距离校准</li>
+            <li>节拍 60 / 72 / 84 BPM 三档可选</li>
+            <li>练习结束即生成镜前状态记录</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tagline">可复用性</span>
+          <h3>离开教室依然能练</h3>
+          <p>对镜h1v1的每个动作都对应一个日常场景：面试前、会议发言前、直播开播前、拍摄开机前。练完不必依赖器械，一面家用镜子与三分钟安静时间即可复现，这也是我们坚持单人互动的原因。</p>
+          <ul class="feature-list">
+            <li>7 天镜前微练习清单</li>
+            <li>场景化口令卡可随身携带</li>
+            <li>月度打卡自动累计时长</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- program -->
+  <section id="program" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Programs</div>
+        <h2>对镜h1v1课程矩阵：找到与你当下状态匹配的一档</h2>
+        <p>课程按“稳定度—表达度—临场度”三条线递增。初次接触对镜h1v1的学员建议从基础沉浸档进入，先解决呼吸与站姿；需要面对镜头的学员可直接选择临场表达档，把单人互动推进到镜头语境。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">入门 · 5 分钟</span>
+          <h3>镜前稳定档</h3>
+          <p>用最短时间完成一次完整的对镜h1v1基础循环：站定、呼吸下沉、视线锁定、一次自我介绍。适合每天早晚各一次的固定练习。</p>
+          <p class="meta">频次建议：每日 2 次 · 周期 14 天</p>
+        </article>
+        <article class="card">
+          <span class="tagline">进阶 · 20 分钟</span>
+          <h3>沉浸互动档</h3>
+          <p>在基础循环上叠加情绪切换与语境训练：平静陈述、轻度异议、即兴感谢三种镜前状态依次完成，教练在切换节点给出停顿建议。</p>
+          <p class="meta">频次建议：每周 3 次 · 周期 4 周</p>
+        </article>
+        <article class="card">
+          <span class="tagline">高阶 · 45 分钟</span>
+          <h3>临场表达档</h3>
+          <p>面向需要长期面对镜头的学员，把对镜h1v1的镜前单人互动与镜头录制结合：先对镜，再对机，最后对镜复看，形成完整的三段闭环。</p>
+          <p class="meta">频次建议：每周 2 次 · 周期 8 周</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- method steps -->
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Method</div>
+        <h2>对镜h1v1的四步循环：从站位到复看</h2>
+        <p>每一轮对镜h1v1都沿固定顺序推进，顺序本身比时长更重要。学员常在第 2 步遇到困难——视线在镜中不稳定，说明呼吸尚未真正下沉，此时应回到第 1 步而非硬撑。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>站位校准</h3>
+          <p>双脚与肩同宽，镜距约 1.2 米，重心落在脚掌中部。校准一次即可，后续练习可快速复现。</p>
+        </div>
+        <div class="step">
+          <h3>呼吸下沉</h3>
+          <p>四拍吸气、六拍呼气，重复三轮。呼气时长大于吸气是对镜h1v1中最关键的一处细节。</p>
+        </div>
+        <div class="step">
+          <h3>视线对话</h3>
+          <p>目视镜中自己的眼睛而非额头或衣领，说出 30 秒自我介绍。允许中途停顿，停顿后重新起句。</p>
+        </div>
+        <div class="step">
+          <h3>复看记录</h3>
+          <p>回看镜前录像，只挑出一个可改动作带入下一次。一次只改一个，是沉浸体验能持续的原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- journal / filter + search -->
+  <section id="journal" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Journal</div>
+        <h2>对镜h1v1观察：来自镜前练习的真实记录</h2>
+        <p>栏目持续更新对镜h1v1相关的练习笔记、场景点评与节奏建议。可按标签筛选，也可直接搜索关键词，结果实时过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="对镜h1v1栏目标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="呼吸" aria-pressed="false">呼吸</button>
+          <button class="chip" data-filter="眼神" aria-pressed="false">眼神</button>
+          <button class="chip" data-filter="镜头" aria-pressed="false">镜头</button>
+          <button class="chip" data-filter="场景" aria-pressed="false">场景</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label class="skip" for="searchInput">搜索对镜h1v1观察</label>
+          <input id="searchInput" type="search" placeholder="搜索：眼神、呼吸、镜头…" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid g3" id="articleGrid">
+        <article class="card article-card" data-tags="呼吸 场景" data-title="呼气比吸气长，是对镜h1v1里最省力的一步">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=700&q=80" alt="学员在镜前做四拍吸气六拍呼气的对镜h1v1呼吸下沉练习" loading="lazy" width="700" height="438">
+          <h3>呼气比吸气长，是对镜h1v1里最省力的一步</h3>
+          <p class="meta">呼吸 · 2026-12-03</p>
+          <p class="excerpt">把呼气拉长到六拍，肩颈的紧度会在第二组呼吸后出现可见变化。这是对镜h1v1中最容易被忽略、却最有效的基础动作，也是后续眼神训练的前置条件。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false" data-like="86">♥ 点赞 <span class="num">86</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="眼神 场景" data-title="视线锁定的三条对镜h1v1进阶规则">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="学员与镜中影像保持视线交流，练习对镜h1v1三人称眼神锁定" loading="lazy" width="700" height="438">
+          <h3>视线锁定的三条对镜h1v1进阶规则</h3>
+          <p class="meta">眼神 · 2026-11-27</p>
+          <p class="excerpt">看眼睛、不看额头；允许眨眼、不允许躲闪；一段话只说一次、不复述。三条规则组合起来，能让镜前单人互动的稳定度明显提升。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false" data-like="72">♥ 点赞 <span class="num">72</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="镜头 场景" data-title="从对镜到对机：临场表达档的三段闭环">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=80" alt="学员面对镜头架进行对镜h1v1临场表达档录制回看" loading="lazy" width="700" height="438">
+          <h3>从对镜到对机：临场表达档的三段闭环</h3>
+          <p class="meta">镜头 · 2026-11-19</p>
+          <p class="excerpt">先对镜找到呼吸节奏，再对机录制 90 秒陈述，最后回到镜子复看录像。对镜h1v1的三段闭环把镜前经验迁移到真实镜头语境。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false" data-like="64">♥ 点赞 <span class="num">64</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="场景" data-title="面试前 5 分钟，如何完成一次对镜h1v1热身">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="求职者在办公场所镜前进行对镜h1v1五分钟面试回暖练习" loading="lazy" width="700" height="438">
+          <h3>面试前 5 分钟，如何完成一次对镜h1v1热身</h3>
+          <p class="meta">场景 · 2026-11-08</p>
+          <p class="excerpt">不需要完整设备，一面镜子、一个安静角落即可。对镜h1v1的短时热身只保留三件事：三次深呼吸、一句自我介绍、一次微笑收尾。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false" data-like="91">♥ 点赞 <span class="num">91</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="呼吸 镜头" data-title="镜前录像复看：一次只改一个动作">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="学员在屏幕前复看对镜h1v1镜前录像并记录肩颈状态" loading="lazy" width="700" height="438">
+          <h3>镜前录像复看：一次只改一个动作</h3>
+          <p class="meta">呼吸 · 2026-10-30</p>
+          <p class="excerpt">录像里同时出现的毛病往往有主次。对镜h1v1建议先处理影响呼吸的那一个，其余问题在后续轮次自然缓解，避免一次练习塞入过多修改项。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false" data-like="58">♥ 点赞 <span class="num">58</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="眼神" data-title="镜中对称感如何影响自我评价">
+          <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=700&q=80" alt="学员在柔和镜面环境中观察自身对称感，属于对镜h1v1眼神训练内容" loading="lazy" width="700" height="438">
+          <h3>镜中对称感如何影响自我评价</h3>
+          <p class="meta">眼神 · 2026-10-21</p>
+          <p class="excerpt">镜像与真实左右相反，会让人对细微不对称格外敏感。对镜h1v1把注意力从“好不好看”转向“是否稳定”，评价轴心改变后，紧张感随之下降。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" type="button" aria-pressed="false" data-like="49">♥ 点赞 <span class="num">49</span></button>
+            <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="icon-btn copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- experience & voices -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Voices</div>
+        <h2>学员在 30 天对镜h1v1打卡后的变化</h2>
+        <p>我们每四周收集一次打卡反馈，关注的是可观察的行为变化，而非情绪化的形容词。以下三条来自不同起点的学员记录。</p>
+      </div>
+      <div class="quote-strip">
+        <div class="quote">
+          “以前面对镜头会不自觉地收下巴，现在对镜h1v1时能先感到呼吸变浅，然后主动把气沉下去。会议发言前做一次五分钟版本就够了。”
+          <b>—— 林同学，产品经理，练习 42 次</b>
+        </div>
+        <div class="quote">
+          “最喜欢的是只改一个动作这条规矩。前两周我一直只练视线锁定，第三周才发现肩颈早就松了。对镜h1v1真的不用贪多。”
+          <b>—— 郑同学，应届生，练习 30 次</b>
+        </div>
+        <div class="quote">
+          “带练教练只在节点开口，这一点让单人互动特别安静。沉浸体验像是把房间外的所有声音都关掉了，只剩下镜子里的自己。”
+          <b>—— 许同学，主播，练习 66 次</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- join -->
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Join</div>
+        <h2>如何开始你的第一次对镜h1v1</h2>
+        <p>我们保留一条最简路径：确认档位、预约带练、完成第一次 20 分钟沉浸互动、拿到镜前状态记录。全程无需准备器材，家用镜子即可。</p>
+      </div>
+      <div class="grid g2">
+        <div class="panel">
+          <h3>预约前你可以先自测三件事</h3>
+          <ul class="feature-list">
+            <li>面向镜子站立一分钟，是否感到肩部不自觉上提。</li>
+            <li>说出 30 秒自我介绍时，是否出现明显停顿或重复起句。</li>
+            <li>面对镜头录制 15 秒视频，回看时是否回避眼神接触。</li>
+          </ul>
+          <p style="margin-top:1rem">三件事中有两件为“是”，说明你的呼吸与视线尚不稳定，建议从镜前稳定档起步；仅一件为“是”，可直接进入沉浸互动档。</p>
+        </div>
+        <div class="panel">
+          <h3>常见入口与节奏</h3>
+          <p>对镜h1v1提供线下镜前空间与远程带练两种形式。线下以 45 分钟临场表达档为主，远程以 20 分钟沉浸互动档为主，两者使用同一套四步循环与复看规则。</p>
+          <p>新手常见节奏是前两周每日一次 5 分钟，第三周起加一次 20 分钟，第四周进入录像复看。节奏不强求，打卡记录会自动累计，中断后可从最近一次继续。</p>
+          <a class="btn btn-primary" href="#journal">先读观察，再决定档位</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于对镜h1v1的常见问题</h2>
+        <p>以下问题来自预约前咨询与打卡群高频提问，答案以对镜h1v1的实际执行规则为准。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>对镜h1v1必须是线下面对面进行吗？</summary>
+          <p class="answer">不是。对镜h1v1的核心是单人镜前互动的结构，线下与远程使用同一套四步循环。远程时教练通过视频观察你的镜前状态，只在节点给出反馈，节奏与线下一致。</p>
+        </details>
+        <details>
+          <summary>一面普通家用镜子能否满足沉浸体验要求？</summary>
+          <p class="answer">可以。沉浸体验主要来自呼吸节奏与注意力收拢，而非设备。建议选择镜面干净、无杂物倒影的镜子，并把手机静音放在视野之外。</p>
+        </details>
+        <details>
+          <summary>每天只有五分钟，够不够进行对镜h1v1？</summary>
+          <p class="answer">够。5 分钟的镜前稳定档就是为此设计，包含站位校准、三轮深呼吸、一次 30 秒自我介绍。短时高频往往比一次长时间练习更容易形成稳定习惯。</p>
+        </details>
+        <details>
+          <summary>镜前录像会不会让人更紧绷？</summary>
+          <p class="answer">初期确实可能。对镜h1v1建议前 7 天只对镜不录制，第 8 天起加入录像，并在复看时只挑一个可改动作。录制是工具，不是评分表。</p>
+        </details>
+        <details>
+          <summary>对镜h1v1适合哪些人群？</summary>
+          <p class="answer">需要面对镜头、会议发言、面试答辩、直播开播，或希望提升自我表达稳定度的人群均可参与。我们不涉及任何治疗性质的承诺，只提供可执行的动作与节奏建议。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>对镜h1v1</h3>
+        <p>专注单人镜前互动与沉浸式体验的品牌，以一对一节奏、四步循环与录像复看，帮助学员把镜前练习变成日常可复用的自我表达方法。</p>
+        <form class="subscribe" id="subscribeForm">
+          <label class="skip" for="subEmail">订阅对镜h1v1月刊</label>
+          <input id="subEmail" type="email" placeholder="留下邮箱，订阅对镜h1v1月刊" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#program">课程矩阵</a></li>
+          <li><a href="#method">四步循环</a></li>
+          <li><a href="#journal">镜前观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">开始练习</a></li>
+          <li><a href="#experience">学员反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>服务时间：周一至周日 09:00–21:00</li>
+          <li>镜前空间：城市体验点三处</li>
+          <li>社交：对镜h1v1 官方账号</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 对镜h1v1 · 单人镜前互动与沉浸式体验</span>
+      <span>对镜h1v1 · 对镜h1v1单人互动 · 对镜h1v1沉浸体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle'),menu=document.getElementById('navMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* active nav highlight */
+  var links=Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){
+            var on=a.getAttribute('href')==='#'+e.target.id;
+            if(on){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* filter + search */
+  var grid=document.getElementById('articleGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var form=document.getElementById('searchForm');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var title=(c.getAttribute('data-title')||'')+' '+(c.textContent||'').toLowerCase();
+      var tagOk=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var textOk=(q==='')||title.toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&textOk;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var old=grid.querySelector('.empty');
+    if(old)old.remove();
+    if(visible===0){
+      var d=document.createElement('div');
+      d.className='empty';
+      d.textContent='没有找到匹配“'+(q||activeFilter)+'”的对镜h1v1观察，试试“呼吸”“眼神”或“镜头”。';
+      grid.appendChild(d);
+      showToast('暂无匹配结果，已给出提示');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(cards.some(function(c){return c.style.display!=='none';})){
+      showToast('已按关键词“'+input.value.trim()+'”筛选对镜h1v1观察');
+    }
+  });
+
+  /* like / save / copy */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.icon-btn');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-like'),10);
+      var num=btn.querySelector('.num');
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      num.textContent=pressed?base:base+1;
+      showToast(pressed?'已取消点赞':'感谢点赞，已记入镜前观察热度');
+    }
+    if(btn.classList.contains('save')){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已收藏到你的对镜h1v1清单');
+    }
+    if(btn.classList.contains('copy')){
+      var card=btn.closest('.article-card');
+      var title=card?card.getAttribute('data-title'):'对镜h1v1观察';
+      var url=location.href.split('#')[0]+'#journal';
+      function done(){showToast('链接已复制：'+title);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url+' · '+title).then(done).catch(done);
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(err){}
+        document.body.removeChild(ta);done();
+      }
+    }
+  });
+
+  /* subscribe */
+  var sub=document.getElementById('subscribeForm');
+  sub.addEventListener('submit',function(e){
+    e.preventDefault();
+    var el=document.getElementById('subEmail');
+    if(el.value.indexOf('@')>-1){
+      showToast('订阅成功，下一期对镜h1v1月刊将发送至 '+el.value);
+      el.value='';
+    }else{
+      showToast('请填写有效的邮箱地址');
+    }
+  });
+})();
+</script>
+</body>
+</html>
